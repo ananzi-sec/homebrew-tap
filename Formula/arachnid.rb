@@ -5,23 +5,23 @@ class Arachnid < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ananzi-sec/arachnid/releases/download/arachnid-v0.1.0/arachnid-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "053e7a4deaa4442e510fe642f2ee06596604c293ba3046b10679ade1e7a18aab"
+      url "https://github.com/ananzi-sec/arachnid/releases/download/arachnid-v0.2.0/arachnid-0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "cd8d223aeaaec29bea0bfbd062546dbbb0a270fe54e7ead411bcdc039dc49d1a"
     end
     on_intel do
-      url "https://github.com/ananzi-sec/arachnid/releases/download/arachnid-v0.1.0/arachnid-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "69f61868b482da394a3dab05706c4a7179e15edcc9a21adc6acb288931d1cc47"
+      url "https://github.com/ananzi-sec/arachnid/releases/download/arachnid-v0.2.0/arachnid-0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "2a755a963ca60b96ccb82086c7065aae781103250d3ff11ff9843abd79a5cb95"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ananzi-sec/arachnid/releases/download/arachnid-v0.1.0/arachnid-0.1.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "94caace799c28f0bd1ce44b58c510a2e467607b682c60cba095fc9b4ea6eb186"
+      url "https://github.com/ananzi-sec/arachnid/releases/download/arachnid-v0.2.0/arachnid-0.2.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "44d903f6b63189dcb92d6b6233fb56903a016e9b86d367f7e5297b5f0c28ec25"
     end
     on_intel do
-      url "https://github.com/ananzi-sec/arachnid/releases/download/arachnid-v0.1.0/arachnid-0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "433bd6cc23b94a09155b0f11225d0e1cfa23ccc4f5336bc711586d90244ae919"
+      url "https://github.com/ananzi-sec/arachnid/releases/download/arachnid-v0.2.0/arachnid-0.2.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "54ab72225f9c3f15034830dfc4311533d3dd7b6bfed9177a503efa70c6987b2e"
     end
   end
 
